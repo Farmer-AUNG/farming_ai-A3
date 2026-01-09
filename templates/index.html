@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Farming AI</title>
+</head>
+<body>
+    <h1>Farming AI Question & Answer</h1>
+    <form method="POST">
+        <label>မေးချင်တာရေးပါ:</label>
+        <input type="text" name="question">
+        <button type="submit">မေးမယ်</button>
+    </form>
+
+    {% if answer %}
+        <h2>အဖြေ:</h2>
+        <p>{{ answer }}</p>
+    {% endif %}
+</body>
+</html>
